@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Oishee, a student developer who builds mobile apps with Flutter and Supabase.">
+  <title>Contact | Oishee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a class="site-title" href="index.html">Oishee's Portfolio</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>Contact me</h1>
+        <p>Have a question, a project idea, or feedback on my work? Send me a message.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+
+        <form id="contact-form" action="#" method="post">
+
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="field">
+            <label for="course">Department or course</label>
+            <select id="course" name="course">
+              <option value="">Choose one</option>
+              <option value="cse">Computer Science and Engineering</option>
+              <option value="it">Information Technology</option>
+              <option value="se">Software Engineering</option>
+              <option value="eee">Electrical and Electronic Engineering</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>Interests</legend>
+            <div class="choice-row">
+              <label><input type="checkbox" name="interests" value="web-design"> Web Design</label>
+              <label><input type="checkbox" name="interests" value="programming"> Programming</label>
+              <label><input type="checkbox" name="interests" value="database"> Database</label>
+              <label><input type="checkbox" name="interests" value="mobile"> Mobile Apps</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Preferred contact method</legend>
+            <div class="choice-row">
+              <label><input type="radio" name="contact-method" value="email" checked> Email</label>
+              <label><input type="radio" name="contact-method" value="phone"> Phone</label>
+              <label><input type="radio" name="contact-method" value="chat"> Chat</label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="message">Message or feedback</label>
+            <textarea id="message" name="message" placeholder="Write your message here" required></textarea>
+          </div>
+
+          <div class="form-buttons">
+            <button type="submit" class="btn">Send message</button>
+            <button type="reset" class="btn btn-outline">Reset form</button>
+            <button type="button" class="btn btn-accent" onclick="alert('Hello! Thanks for visiting my portfolio.')">Alert</button>
+          </div>
+
+        </form>
+
+        <aside class="contact-card">
+          <h2>Other ways to reach me</h2>
+          <ul>
+            <li><strong>Email</strong> <a href="arnynathoishee1318@gmail.com">arnynathoishee1318@gmail.com</a></li>
+            <li><strong>GitHub</strong> <a href="https://github.com/ArnyNath-Oishee">github.com/ArnyNath-Oishee</a></li>
+            
+          </ul>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // No server is needed for this project: show a confirmation, then clear the form.
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      alert("Thank you, " + document.getElementById("name").value + "! Your message has been sent.");
+      this.reset();
+    });
+  </script>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Oishee. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

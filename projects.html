@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Oishee, a student developer who builds mobile apps with Flutter and Supabase.">
+  <title>Projects | Oishee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a class="site-title" href="index.html">Oishee's Portfolio</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>My projects</h1>
+        <p>Three projects that show how I think about design, data, and code.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <article class="project">
+          <img class="project-image" src="images/campus-connect.svg" alt="Illustration of the Campus Connect app on a phone showing a task list">
+          <div>
+            <h2>Campus Connect</h2>
+            <ul class="tags">
+              <li>Flutter</li>
+              <li>Supabase</li>
+              <li>PostgreSQL</li>
+            </ul>
+            <p>
+              A mobile platform for universities that connects students and teachers through
+              task-based work. Teachers post tasks, students browse and apply, and both sides
+              get notified as things change.
+            </p>
+            <ul class="points">
+              <li>Student profiles, task details, and application tracking</li>
+              <li>Live data from Supabase tables for profiles, tasks, and applications</li>
+              <li>File upload to Supabase Storage, working on mobile and web</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <img class="project-image" src="images/bangla-compiler.svg" alt="Illustration of a code editor window next to compiled output">
+          <div>
+            <h2>Bangla Compiler</h2>
+            <ul class="tags">
+              <li>Compiler design</li>
+              <li>Parsing</li>
+              <li>Programming languages</li>
+            </ul>
+            <p>
+              A compiler project that explores how a programming language can be read, checked,
+              and translated into something a computer can run. It was a hands-on way to learn
+              how the tools I use every day work underneath.
+            </p>
+            <ul class="points">
+              <li>Breaks source code into tokens and checks its structure</li>
+              <li>Reports clear errors when the code is not valid</li>
+              <li>Built to understand compilers from the inside out</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <img class="project-image" src="images/crime-system.svg" alt="Illustration of case files and class diagram for the Crime Investigation Management System">
+          <div>
+            <h2>Crime Investigation Management System</h2>
+            <ul class="tags">
+              <li>Java</li>
+              <li>OOP</li>
+              <li>File handling</li>
+            </ul>
+            <p>
+              A Java console application for managing criminals, police officers, and case evidence.
+              It was designed around the four pillars of object-oriented programming.
+            </p>
+            <ul class="points">
+              <li>Abstract base class extended by Criminal and PoliceOfficer</li>
+              <li>Case class that holds a list of Evidence items</li>
+              <li>Data saved to a text file so records survive between runs</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Oishee. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
