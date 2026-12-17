@@ -3,123 +3,130 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of Oishee, a student developer who builds mobile apps with Flutter and Supabase.">
-  <title>Contact | Oishee</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Contact | Arny Nath Oishee</title>
+  <meta name="description" content="Contact Arny Nath Oishee about research, programming, campus projects or feedback.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&amp;family=Fraunces:ital,wght@0,400;0,700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- The same menu appears on every page. -->
   <header>
-    <div class="container header-inner">
-      <a class="site-title" href="index.html">Oishee's Portfolio</a>
+    <div class="container topbar">
+      <a class="site-title" href="index.html">Oishee</a>
       <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
-        </ul>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" aria-current="page">Contact</a>
       </nav>
+      <div class="socials">
+        <a href="https://github.com/ArnyNath-Oishee" aria-label="GitHub profile">
+          <img src="images/github.svg" alt="" width="23" height="23">
+        </a>
+        <a href="https://www.linkedin.com/in/arny-nath-oishee-165547290" aria-label="LinkedIn profile">
+          <img src="images/linkedin.svg" alt="" width="22" height="22">
+        </a>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="page-title">
-      <div class="container">
-        <h1>Contact me</h1>
-        <p>Have a question, a project idea, or feedback on my work? Send me a message.</p>
-      </div>
+  <main id="main" class="container page contact">
+    <section aria-labelledby="contact-title">
+      <h1 id="contact-title">Get in <span class="accent">touch.</span></h1>
+      <p class="lead">Have feedback on a project or a research question you’d like to explore together? I’d love to hear from you.</p>
+      <ul class="contact-links">
+        <li>
+          <a id="email-link" href="mailto:arnynathoishee1318@gmail.com"><img src="images/mail.svg" width="21" height="21" alt="Email">arnynathoishee1318@gmail.com</a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/arny-nath-oishee-165547290"><img src="images/linkedin.svg" width="20" height="20" alt="">LinkedIn</a>
+        </li>
+        <li>
+          <a href="https://github.com/ArnyNath-Oishee"><img src="images/github.svg" width="21" height="21" alt="">GitHub</a>
+        </li>
+      </ul>
     </section>
 
-    <section class="section">
-      <div class="container contact-layout">
-
-        <form id="contact-form" action="#" method="post">
-
-          <div class="field">
+    <section class="message-box" aria-labelledby="form-title">
+      <h2 id="form-title">Write a message</h2>
+      <p class="note">Class demo only. This form shows a confirmation without sending an email. To reach me, use my email link.</p>
+      <form id="contact-form" method="post">
+        <div class="form-row">
+          <div>
             <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Your full name" required>
+            <input type="text" class="field" id="name" name="name" placeholder="Your name" autocomplete="name" maxlength="75" required>
           </div>
-
-          <div class="field">
+          <div>
             <label for="email">Email address</label>
-            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <input type="email" class="field" id="email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="120" required>
           </div>
+        </div>
 
-          <div class="field">
-            <label for="course">Department or course</label>
-            <select id="course" name="course">
-              <option value="">Choose one</option>
-              <option value="cse">Computer Science and Engineering</option>
-              <option value="it">Information Technology</option>
-              <option value="se">Software Engineering</option>
-              <option value="eee">Electrical and Electronic Engineering</option>
-              <option value="other">Other</option>
-            </select>
+        <div>
+          <label for="department">Department</label>
+          <select class="field" id="department" name="department" required>
+            <option value="" selected disabled>Choose a department</option>
+            <option>Computer Science &amp; Engineering</option>
+            <option>Electrical &amp; Electronic Engineering</option>
+            <option>Civil Engineering</option>
+            <option>Business Administration</option>
+            <option>English</option>
+            <option>Other</option>
+            <option>Not affiliated with a department</option>
+          </select>
+        </div>
+
+        <!-- Checkboxes allow several choices. -->
+        <fieldset>
+          <legend>Interests <span>(optional)</span></legend>
+          <div class="options">
+            <label><input type="checkbox" name="interests" value="Web Design">Web Design</label>
+            <label><input type="checkbox" name="interests" value="Programming">Programming</label>
+            <label><input type="checkbox" name="interests" value="Database">Database</label>
+            <label><input type="checkbox" name="interests" value="AI Research">AI Research</label>
           </div>
+        </fieldset>
 
-          <fieldset>
-            <legend>Interests</legend>
-            <div class="choice-row">
-              <label><input type="checkbox" name="interests" value="web-design"> Web Design</label>
-              <label><input type="checkbox" name="interests" value="programming"> Programming</label>
-              <label><input type="checkbox" name="interests" value="database"> Database</label>
-              <label><input type="checkbox" name="interests" value="mobile"> Mobile Apps</label>
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>Preferred contact method</legend>
-            <div class="choice-row">
-              <label><input type="radio" name="contact-method" value="email" checked> Email</label>
-              <label><input type="radio" name="contact-method" value="phone"> Phone</label>
-              <label><input type="radio" name="contact-method" value="chat"> Chat</label>
-            </div>
-          </fieldset>
-
-          <div class="field">
-            <label for="message">Message or feedback</label>
-            <textarea id="message" name="message" placeholder="Write your message here" required></textarea>
+        <!-- Both radio buttons share the same name, so only one can be selected. -->
+        <fieldset>
+          <legend>Preferred contact method</legend>
+          <div class="options">
+            <label><input type="radio" name="reply" value="Email" checked>Email</label>
+            <label><input type="radio" name="reply" value="LinkedIn">LinkedIn</label>
           </div>
+        </fieldset>
+        <div>
+          <label for="message">Message or feedback</label>
+          <textarea class="field" id="message" name="message" rows="4" placeholder="What’s on your mind?" maxlength="1000" required></textarea>
+        </div>
 
-          <div class="form-buttons">
-            <button type="submit" class="btn">Send message</button>
-            <button type="reset" class="btn btn-outline">Reset form</button>
-            <button type="button" class="btn btn-accent" onclick="alert('Hello! Thanks for visiting my portfolio.')">Alert</button>
-          </div>
-
-        </form>
-
-        <aside class="contact-card">
-          <h2>Other ways to reach me</h2>
-          <ul>
-            <li><strong>Email</strong> <a href="arnynathoishee1318@gmail.com">arnynathoishee1318@gmail.com</a></li>
-            <li><strong>GitHub</strong> <a href="https://github.com/ArnyNath-Oishee">github.com/ArnyNath-Oishee</a></li>
-            
-          </ul>
-        </aside>
-
-      </div>
+        <div class="actions">
+          <button class="button" type="submit">Submit</button>
+          <button class="button outline" type="reset">Reset</button>
+        </div>
+      </form>
     </section>
   </main>
 
-  <script>
-    // No server is needed for this project: show a confirmation, then clear the form.
-    document.getElementById("contact-form").addEventListener("submit", function (event) {
-      event.preventDefault();
-      alert("Thank you, " + document.getElementById("name").value + "! Your message has been sent.");
-      this.reset();
-    });
-  </script>
-
   <footer>
-    <div class="container">
-      <p>&copy; 2026 Oishee. All rights reserved.</p>
+    <div class="container footer-row">
+      <p>&copy; 2026 Arny Nath Oishee</p>
+      <div class="footer-links">
+        <a href="https://github.com/ArnyNath-Oishee">GitHub</a>
+        <a href="https://www.linkedin.com/in/arny-nath-oishee-165547290">LinkedIn</a>
+        <a href="mailto:arnynathoishee1318@gmail.com">Email</a>
+      </div>
     </div>
   </footer>
 
+  <!-- The browser checks the required fields before this runs. -->
+  <script>
+    document.getElementById("contact-form").onsubmit = function (event) {
+      event.preventDefault();
+      alert("Thank you! Your message has been submitted.");
+      this.reset();
+    };
+  </script>
 </body>
 </html>

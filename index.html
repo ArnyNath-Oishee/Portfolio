@@ -3,78 +3,112 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of Oishee, a student developer who builds mobile apps with Flutter and Supabase.">
-  <title>Home | Oishee</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Arny Nath Oishee | CSE Student &amp; Researcher</title>
+  <meta name="description" content="Arny Nath Oishee, a final-year CSE student at Leading University in Sylhet, shares her mobile apps, Java projects and computer vision research.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&amp;family=Fraunces:ital,wght@0,400;0,700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+  <a class="skip" href="#main">Skip to content</a>
+  
   <header>
-    <div class="container header-inner">
-      <a class="site-title" href="index.html">Oishee's Portfolio</a>
+    <div class="container topbar">
+      <a class="site-title" href="index.html">Oishee</a>
       <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
       </nav>
+      <div class="socials">
+        <a href="https://github.com/ArnyNath-Oishee" aria-label="GitHub profile">
+          <img src="images/github.svg" alt="" width="23" height="23">
+        </a>
+        <a href="https://www.linkedin.com/in/arny-nath-oishee-165547290" aria-label="LinkedIn profile">
+          <img src="images/linkedin.svg" alt="" width="22" height="22">
+        </a>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-inner">
-        <div>
-          <h1>Hi, I'm Oishee.</h1>
-          <p class="lead">
-            I'm a student developer who designs and builds mobile applications with Flutter and Supabase.
-            I enjoy turning everyday problems, like connecting students with teachers for project work,
-            into clean and reliable software.
-          </p>
-          <p>
-            Alongside mobile development, I study object-oriented programming in Java and I'm
-            always looking for the next project to learn from. Take a look around to see what I've built.
-          </p>
-          <div class="button-row">
-            <a class="btn" href="projects.html">View my projects</a>
-            <a class="btn btn-outline" href="contact.html">Get in touch</a>
-          </div>
+  <main id="main">
+    <!-- Introduction -->
+    <section class="container hero" aria-labelledby="intro">
+      <div>
+        <p class="label"><img src="images/pin.svg" width="18" height="18" alt=""> Sylhet, Bangladesh</p>
+        <h1 id="intro">Arny Nath <span class="accent">Oishee.</span></h1>
+        <p class="role">CSE Student &amp; Research Assistant</p>
+        <p class="bio">I build mobile apps at Leading University and study how AI interprets brain scans at DeepNetLab.</p>
+        <div class="actions">
+          <a class="button" href="projects.html">
+            <img src="images/folder.svg" width="20" height="20" alt="">View Projects
+          </a>
+          <a class="button outline" href="contact.html">
+            <img src="images/mail.svg" width="20" height="20" alt="">Contact Me
+          </a>
         </div>
-        <img class="profile-photo" src="images/profile.svg" alt="Portrait of Oishee">
       </div>
+      <img class="portrait" src="images/oishee.webp" alt="Arny Nath Oishee in a lavender sari">
     </section>
 
-    <section class="section section-alt">
-      <div class="container">
-        <h2>What I work on</h2>
-        <ul class="focus-list">
-          <li>
-            <strong>Mobile apps</strong>
-            Cross-platform apps in Flutter with screens that are simple to use.
-          </li>
-          <li>
-            <strong>Backends and data</strong>
-            Supabase and SQL for sign-in, storage, and well-structured data.
-          </li>
-          <li>
-            <strong>Object-oriented design</strong>
-            Java projects built on clear classes, inheritance, and abstraction.
-          </li>
-        </ul>
+    <!-- Each card links to its full description on the Projects page. -->
+    <section class="container featured" aria-labelledby="featured-title">
+      <div class="section-title">
+        <h2 id="featured-title"> Featured Projects</h2>
+        <a class="link" href="projects.html">
+          <img src="images/grid.svg" width="18" height="18" alt="">View all projects
+        </a>
+      </div>
+      <div class="cards">
+        <a class="card" href="projects.html#campus-connect">
+          <div class="phone"><img src="images/campus.webp" alt="Campus Connect mobile app splash screen"></div>
+          <div>
+            <h3>Campus Connect</h3>
+            <p>A campus app for finding tasks and tracking student applications.</p>
+            <span class="technology">Flutter · Dart · Supabase · PostgreSQL</span>
+          </div>
+        </a>
+
+        <a class="card" href="projects.html#brain-mri">
+          <img class="scans" src="images/mri.png" alt="Three sample brain MRI scans from my research dataset">
+          <div>
+            <h3>Brain MRI Classification</h3>
+            <p>Ongoing research at DeepNetLab comparing how neural networks classify brain MRI scans.</p>
+            <span class="technology">Python · Computer vision · Transfer learning</span>
+          </div>
+        </a>
+
+        <a class="card" href="projects.html#compiler">
+          <div class="compiler"><img src="images/compiler.webp" alt="Bangla Script compiler main menu"></div>
+          <div>
+            <h3>BanglaScript Compiler</h3>
+            <p>A compiler that translates programs written with Bangla keywords into Python and WebAssembly.</p>
+            <span class="technology">Parsing · Three-address code · WebAssembly</span>
+          </div>
+        </a>
+
+        <a class="card" href="projects.html#investigation">
+          <img class="crime" src="images/crime.webp" alt="Crime Investigation Management System main menu">
+          <div>
+            <h3>Crime Investigation System</h3>
+            <p>A Java application for linking cases, officers and evidence.</p>
+            <span class="technology">Java · OOP · File handling</span>
+          </div>
+        </a>
+
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container">
-      <p>&copy; 2026 Oishee. All rights reserved.</p>
+    <div class="container footer-row">
+      <p>&copy; 2026 Arny Nath Oishee</p>
+      <div class="footer-links">
+        <a href="https://github.com/ArnyNath-Oishee">GitHub</a>
+        <a href="https://www.linkedin.com/in/arny-nath-oishee-165547290">LinkedIn</a>
+        <a href="mailto:arnynathoishee1318@gmail.com">Email</a>
+      </div>
     </div>
   </footer>
-
 </body>
 </html>

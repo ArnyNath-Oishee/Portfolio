@@ -3,243 +3,208 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of Oishee, a student developer who builds mobile apps with Flutter and Supabase.">
-  <title>About | Oishee</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>About | Arny Nath Oishee</title>
+  <meta name="description" content="About Arny Nath Oishee, her education in Sylhet, technical skills and undergraduate research at DeepNetLab.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&amp;family=Fraunces:ital,wght@0,400;0,700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- The same menu appears on every page. -->
   <header>
-    <div class="container header-inner">
-      <a class="site-title" href="index.html">Oishee's Portfolio</a>
+    <div class="container topbar">
+      <a class="site-title" href="index.html">Oishee</a>
       <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active" aria-current="page">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
       </nav>
+      <div class="socials">
+        <a href="https://github.com/ArnyNath-Oishee" aria-label="GitHub profile">
+          <img src="images/github.svg" alt="" width="23" height="23">
+        </a>
+        <a href="https://www.linkedin.com/in/arny-nath-oishee-165547290" aria-label="LinkedIn profile">
+          <img src="images/linkedin.svg" alt="" width="22" height="22">
+        </a>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="page-title">
-      <div class="container">
-        <h1>About me</h1>
-        <p>Final-year Computer Science and Engineering undergraduate at Leading University with practical experience in software development, machine learning, and deep learning through academic projects and research. Currently serving as an Undergraduate Research Assistant at DeepNetLab, where I am involved in research activities including model development, experimentation, performance evaluation, and scientific writing under the guidance of a research supervisor. My interests include Artificial Intelligence, Machine Learning, Computer Vision, and Cybersecurity, with a particular focus on exploring responsible and meaningful applications of technology to real-world challenges.</p>
-      </div>
+  
+<main id="main" class="container page">
+
+  <!-- About Me and Educational Background -->
+
+  <div class="about-grid">
+
+    <section class="about">
+
+      <h1>About <span class="accent">me.</span></h1>
+
+      <p class="lead">
+        I'm Arny Nath Oishee, a final-year Computer Science
+        &amp; Engineering student at Leading University, Sylhet.
+      </p>
+
+      <p>
+        My interest in numbers started with cricket.
+        Watching matches with my brothers, I'd try to
+        figure out how the projected score on TV was calculated.
+      </p>
+
+      <p>
+        Now I build mobile apps and work as an undergraduate
+        research assistant at DeepNetLab, where I study
+        how AI classifies brain MRI scans.
+      </p>
+
     </section>
 
-    <section class="section">
-      <div class="container two-col">
-        <div>
-          <h2>Personal information</h2>
-          <dl class="info-list">
-            <dt>Name</dt>
-            <dd>Arny Nath Oishee</dd>
-            <dt>Department</dt>
-            <dd>Computer Science and Engineering</dd>
-            <dt>University</dt>
-            <dd>Leading University</dd>
-            <dt>Interests</dt>
-            <dd>Mobile development, databases, and software design</dd>
-            <dt>Email</dt>
-            <dd><a href="arnynathoishee1318@gmail.com">arnynathoishee1318@gmail.com</a></dd>
-          </dl>
-        </div>
+    <section class="education">
 
-        <div>
-          <h2>Educational background</h2>
-          <ul class="timeline">
-            <li>
-              <span class="when">2023 - Present</span>
-              <strong>B.Sc. in CSE</strong>
-              Leading University
-            </li>
-            <li>
-              <span class="when">2022</span>
-              <strong>Higher Secondary Certificate (HSC)</strong>
-               SYLHET COMMERCE COLLEGE,SYLHET
-            </li>
-            <li>
-              <span class="when">2020</span>
-              <strong>Secondary School Certificate (SSC)</strong>
-              POLICE LINE HIGH SCHOOL,SYLHET
-            </li>
-          </ul>
-        </div>
-      </div>
+      <h2>Educational background</h2>
+
+      <ul class="timeline">
+
+        <li>
+          <span class="when">2023 – Present</span>
+          <strong>B.Sc. in CSE</strong>
+          <p>Leading University</p>
+        </li>
+
+        <li>
+          <span class="when">2022</span>
+          <strong>Higher Secondary Certificate (HSC)</strong>
+          <p>Sylhet Commerce College</p>
+        </li>
+
+        <li>
+          <span class="when">2020</span>
+          <strong>Secondary School Certificate (SSC)</strong>
+          <p>Police Line High School, Sylhet</p>
+        </li>
+
+      </ul>
+
     </section>
 
-    <section class="section section-alt">
-      <div class="container two-col">
-        <div>
-          <h2>Technical skills</h2>
-          <ul class="skills-list">
-            <li>Flutter and Dart for mobile apps</li>
-            <li>Supabase (authentication, database, storage)</li>
-            <li>Java and object-oriented programming</li>
-            <li>PHP and MySQL for REST APIs</li>
-            <li>HTML and CSS for web pages</li>
-            <li>Git and GitHub for version control</li>
-          </ul>
-        </div>
-        <div>
-          <h2>Personal skills</h2>
-          <ol class="skills-list">
-            <li>Problem solving</li>
-            <li>Working in a team</li>
-            <li>Clear communication</li>
-            <li>Learning new tools quickly</li>
-          </ol>
-        </div>
-      </div>
-    </section>
+  </div>
 
-    
-<section class="section">
-  <div class="container">
-    <h2>Academic Results and Achievements</h2>
 
-    <p>
-      B.Sc. in Computer Science and Engineering,
-      Leading University, Sylhet.
-    </p>
+  <!-- Skills -->
 
-    <p>
-      <strong>CGPA:</strong> 3.85 / 4.00 |
-      <strong>Completed Credits:</strong> 118 / 160
-    </p>
+  <section class="block">
+
+    <div class="info-grid">
+
+      <section>
+
+        <h3>Technical Skills</h3>
+
+        <ul>
+          <li>HTML and CSS</li>
+          <li>Python, Java, C and C++</li>
+          <li>Flutter and Dart</li>
+          <li>Supabase, PostgreSQL and MySQL</li>
+          <li>Image classification and model evaluation</li>
+        </ul>
+
+      </section>
+
+      <section>
+
+        <h3>Personal Skills</h3>
+
+        <ul>
+          <li>Problem solving</li>
+          <li>Working in a team</li>
+          <li>Clear communication</li>
+          <li>Learning new tools quickly</li>
+          <li>Attention to detail</li>
+        </ul>
+
+      </section>
+
+    </div>
+
+  </section>
+
+
+  <!-- Academic Results -->
+
+  <section class="block">
+
+    <h2>Academic Results</h2>
 
     <div class="table-wrap">
+
       <table>
-        <caption>
-          Semester-wise academic performance and selected achievements
-        </caption>
 
         <thead>
           <tr>
-            <th scope="col">Semester</th>
-            <th scope="col">Highlight Courses</th>
-            <th scope="col">GPA</th>
-            <th scope="col">Achievement</th>
+            <th scope="col">Qualification</th>
+            <th scope="col">Institution</th>
+            <th scope="col">Year</th>
+            <th scope="col">Result</th>
           </tr>
         </thead>
 
         <tbody>
+
           <tr>
-            <td>Fall 2023</td>
-            <td>
-              Introduction to Computing,
-              Discrete Mathematics,
-              Calculus and Linear Algebra
-            </td>
-            <td>3.92 / 4.00</td>
-            <td>Achieved A+ in five courses</td>
+            <th scope="row">B.Sc. in CSE</th>
+            <td>Leading University</td>
+            <td>2027 (expected)</td>
+            <td>CGPA 3.85 / 4.00</td>
           </tr>
 
           <tr>
-            <td>Spring 2024</td>
-            <td>
-              Structured Programming,
-              Differential Equations,
-              Electrical Circuits
-            </td>
-            <td>3.96 / 4.00</td>
-            <td>Achieved A+ in seven courses</td>
+            <th scope="row">HSC</th>
+            <td>Sylhet Commerce College</td>
+            <td>2022</td>
+            <td>GPA 5.00 / 5.00</td>
           </tr>
 
           <tr>
-            <td>Fall 2024</td>
-            <td>
-              Data Structures,
-              Coordinate Geometry and Vector Analysis
-            </td>
-            <td>3.76 / 4.00</td>
-            <td>Achieved A+ in Data Structures Sessional</td>
-          </tr>
-
-          <tr>
-            <td>Summer 2025</td>
-            <td>
-              Database Management System,
-              Computer Algorithm and Complexity,
-              Theory of Computation
-            </td>
-            <td>3.63 / 4.00</td>
-            <td>Achieved A+ in Database Management System</td>
-          </tr>
-
-          <tr>
-            <td>Fall 2025</td>
-            <td>
-              Smartphone Application Development,
-              Data Communication,
-              Numerical Methods
-            </td>
-            <td><strong>4.00 / 4.00</strong></td>
-            <td>Achieved A+ in all six courses</td>
-          </tr>
-
-          <tr>
-            <td>Spring 2026</td>
-            <td>
-              Object-Oriented Programming,
-              Computer Networks,
-              Software Engineering,
-              Project (I)
-            </td>
-            <td>3.80 / 4.00</td>
-            <td>
-              Developed Campus Connect using Flutter
-              and Supabase; achieved A+ in Project (I)
-            </td>
-          </tr>
-
-          <tr>
-            <td>Summer 2026</td>
-            <td>
-              Artificial Intelligence,
-              Compiler Design and Construction,
-              Microprocessor and Assembly Language
-            </td>
-            <td>3.86 / 4.00</td>
-            <td>
-              Achieved A+ in Compiler Design,
-              Compiler Design Sessional,
-              and Artificial Intelligence Sessional
-            </td>
-          </tr>
-
-          <tr>
-            <td>Fall 2026</td>
-            <td>
-              Computer Security,
-              Operating Systems,
-              Computer Organization and Architecture
-            </td>
-            <td>Ongoing</td>
-            <td>Undergraduate thesis and research activities</td>
+            <th scope="row">SSC</th>
+            <td>Police Line High School, Sylhet</td>
+            <td>2020</td>
+            <td>GPA 4.61 / 5.00</td>
           </tr>
 
         </tbody>
+
       </table>
+
     </div>
+
+    <p class="note">
+      My undergraduate CGPA covers 118 completed credits.
+    </p>
+
+  </section>
+
+
+  <!-- Buttons -->
+
+  <div class="actions">
+    <a class="button" href="projects.html">View Projects</a>
+    <a class="button outline" href="contact.html">Contact Me</a>
   </div>
-</section>
 
+</main>
 
-  </main>
 
   <footer>
-    <div class="container">
-      <p>&copy; 2026 Oishee. All rights reserved.</p>
+    <div class="container footer-row">
+      <p>&copy; 2026 Arny Nath Oishee</p>
+      <div class="footer-links">
+        <a href="https://github.com/ArnyNath-Oishee">GitHub</a>
+        <a href="https://www.linkedin.com/in/arny-nath-oishee-165547290">LinkedIn</a>
+        <a href="mailto:arnynathoishee1318@gmail.com">Email</a>
+      </div>
     </div>
   </footer>
-
 </body>
 </html>

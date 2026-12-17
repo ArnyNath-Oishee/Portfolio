@@ -3,114 +3,114 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of Oishee, a student developer who builds mobile apps with Flutter and Supabase.">
-  <title>Projects | Oishee</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Projects | Arny Nath Oishee</title>
+  <meta name="description" content="Explore Campus Connect, brain MRI classification, a Bangla compiler, a Java case management system and more projects by Arny Nath Oishee.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&amp;family=Fraunces:ital,wght@0,400;0,700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- The same menu appears on every page. -->
   <header>
-    <div class="container header-inner">
-      <a class="site-title" href="index.html">Oishee's Portfolio</a>
+    <div class="container topbar">
+      <a class="site-title" href="index.html">Oishee</a>
       <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="contact.html">Contact</a>
       </nav>
+      <div class="socials">
+        <a href="https://github.com/ArnyNath-Oishee" aria-label="GitHub profile">
+          <img src="images/github.svg" alt="" width="23" height="23">
+        </a>
+        <a href="https://www.linkedin.com/in/arny-nath-oishee-165547290" aria-label="LinkedIn profile">
+          <img src="images/linkedin.svg" alt="" width="22" height="22">
+        </a>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="page-title">
-      <div class="container">
-        <h1>My projects</h1>
-        <p>Three projects that show how I think about design, data, and code.</p>
-      </div>
+  <main id="main" class="container page">
+    <h1>My <span class="accent">projects.</span></h1>
+    <!-- The project IDs match the links on the home page. -->
+    <section aria-label="Featured projects">
+      <article class="project" id="campus-connect">
+        <figure><div class="phone"><img src="images/campus.webp" alt="Campus Connect mobile app splash screen"></div></figure>
+        <div>
+          <p class="label">Mobile app</p>
+          <h2>Campus Connect</h2>
+          <p>How can students find a project to join without losing track of their applications? My team built a campus app with separate spaces for students, teachers and administrators.</p>
+          <p>I worked on the student module, where students can bookmark tasks, apply, check their application status and receive updates. I earned an A+ for this project.</p>
+          <p class="technology">Flutter &middot; Dart &middot; Supabase &middot; PostgreSQL</p>
+          <a class="link" href="https://github.com/brishtish/campusconnect">View on GitHub</a>
+        </div>
+      </article>
+
+      <article class="project" id="brain-mri">
+        <figure><img class="scans" src="images/mri.png" alt="Three sample brain MRI scans from my research dataset"></figure>
+        <div>
+          <p class="label">Ongoing research · DeepNetLab</p>
+          <h2>Brain MRI Classification</h2>
+          <p>Two models can reach similar accuracy and still make different mistakes. In my undergraduate research, I compare how well different neural networks distinguish brain tumor categories in MRI images.</p>
+          <p>I train individual models, test a hybrid that combines features from VGG and ResNet, and examine confusion matrices to see which categories the models mix up.</p>
+          <p class="technology">Python &middot; Computer vision &middot; Transfer learning</p>
+          <a class="link" href="contact.html">Ask about my research</a>
+        </div>
+      </article>
+
+      <article class="project" id="compiler">
+        <figure><div class="compiler"><img src="images/compiler.png" alt="Bangla Script compiler main menu"></div></figure>
+        <div>
+          <p class="label">Compiler design</p>
+          <h2>BanglaScript Compiler</h2>
+          <p>My compiler lets programmers use Bangla keywords and variable names. The lexer splits the source into tokens, and the parser builds a syntax tree for declarations, assignments, loops and conditions.</p>
+          <p>It generates three-address code and produces Python and WebAssembly text. The example checks whether someone is at least 18 and prints the result in Bangla.</p>
+          <p class="technology">Parsing · Three-address code · WebAssembly</p>
+          <a class="link" href="https://github.com/brishtish/compiler_design">View on GitHub</a>
+          <a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7509292104582615040/">See post on LinkedIn</a>
+        </div>
+      </article>
+
+      <article class="project" id="investigation">
+        <figure><img class="crime" src="images/crime.webp" alt="Crime Investigation Management System main menu"></figure>
+        <div>
+          <p class="label">Object-oriented programming</p>
+          <h2>Crime Investigation Management System</h2>
+          <p>I built a menu-driven Java application that connects case records to officers, suspects and evidence. Each type of record has its own class.</p>
+          <p>Users can add, find, update and delete records. The program checks inputs and saves changes to files so the records are still there the next time it opens.</p>
+          <p class="technology">Java &middot; OOP &middot; File handling</p>
+          <a class="link" href="https://www.linkedin.com/posts/arny-nath-165547290_java-oop-programming-ugcPost-7462887480070119424-oYDL/">Watch the demo on LinkedIn</a>
+        </div>
+      </article>
     </section>
 
-    <section class="section">
-      <div class="container">
-
-        <article class="project">
-          <img class="project-image" src="images/campus-connect.svg" alt="Illustration of the Campus Connect app on a phone showing a task list">
-          <div>
-            <h2>Campus Connect</h2>
-            <ul class="tags">
-              <li>Flutter</li>
-              <li>Supabase</li>
-              <li>PostgreSQL</li>
-            </ul>
-            <p>
-              A mobile platform for universities that connects students and teachers through
-              task-based work. Teachers post tasks, students browse and apply, and both sides
-              get notified as things change.
-            </p>
-            <ul class="points">
-              <li>Student profiles, task details, and application tracking</li>
-              <li>Live data from Supabase tables for profiles, tasks, and applications</li>
-              <li>File upload to Supabase Storage, working on mobile and web</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="project">
-          <img class="project-image" src="images/bangla-compiler.svg" alt="Illustration of a code editor window next to compiled output">
-          <div>
-            <h2>Bangla Compiler</h2>
-            <ul class="tags">
-              <li>Compiler design</li>
-              <li>Parsing</li>
-              <li>Programming languages</li>
-            </ul>
-            <p>
-              A compiler project that explores how a programming language can be read, checked,
-              and translated into something a computer can run. It was a hands-on way to learn
-              how the tools I use every day work underneath.
-            </p>
-            <ul class="points">
-              <li>Breaks source code into tokens and checks its structure</li>
-              <li>Reports clear errors when the code is not valid</li>
-              <li>Built to understand compilers from the inside out</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="project">
-          <img class="project-image" src="images/crime-system.svg" alt="Illustration of case files and class diagram for the Crime Investigation Management System">
-          <div>
-            <h2>Crime Investigation Management System</h2>
-            <ul class="tags">
-              <li>Java</li>
-              <li>OOP</li>
-              <li>File handling</li>
-            </ul>
-            <p>
-              A Java console application for managing criminals, police officers, and case evidence.
-              It was designed around the four pillars of object-oriented programming.
-            </p>
-            <ul class="points">
-              <li>Abstract base class extended by Criminal and PoliceOfficer</li>
-              <li>Case class that holds a list of Evidence items</li>
-              <li>Data saved to a text file so records survive between runs</li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
+    <section class="block" aria-labelledby="more-title">
+      <h2 id="more-title"> More Projects</h2>
+      <!-- The browser opens and closes each details section. -->
+    
+      <details>
+        <summary>Exam Preparation Checklist <small>Flutter</small></summary>
+        <p>I built a Flutter app to keep course notes, study topics and revision checklists in one place. Students can sign in, mark topics as complete and track progress by course.</p>
+        <a class="link" href="https://github.com/ArnyNath-Oishee/Final_Project-Dart-">View on GitHub</a>
+      </details>
+      <details>
+        <summary>Vehicle CO₂ Emission Prediction <small>Research project</small></summary>
+        <p>For my AI course, I used multiple linear regression to estimate a vehicle’s CO₂ emissions from its engine size and combined fuel consumption.</p>
+      </details>
+      
     </section>
   </main>
 
   <footer>
-    <div class="container">
-      <p>&copy; 2026 Oishee. All rights reserved.</p>
+    <div class="container footer-row">
+      <p>&copy; 2026 Arny Nath Oishee</p>
+      <div class="footer-links">
+        <a href="https://github.com/ArnyNath-Oishee">GitHub</a>
+        <a href="https://www.linkedin.com/in/arny-nath-oishee-165547290">LinkedIn</a>
+        <a href="mailto:arnynathoishee1318@gmail.com">Email</a>
+      </div>
     </div>
   </footer>
-
 </body>
 </html>
