@@ -276,8 +276,17 @@ li::marker, summary::marker { color: #c7b1ff; }
 .card .phone img { border-radius: 7px; }
 .crime { filter: contrast(1.5) brightness(1.2); }
 /* Show only the menu in the supplied screenshot. */
-.compiler { overflow: hidden; aspect-ratio: 1.7; border-radius: 12px; }
-.compiler img { width: 222%; max-height: none; transform: translate(-1.2%, -3%); }
+.compiler {
+    height: auto;
+}
+
+.compiler img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 12px;
+}
 figure { margin: 0; }
 .project h2 { font-size: 33px; margin: 8px 0 14px; }
 .project p, details p { margin-bottom: 14px; }
@@ -482,4 +491,5 @@ form .button { padding: 9px 22px; }
         font-size: 24px;
     }
 }
+
 
