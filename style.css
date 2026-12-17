@@ -492,4 +492,8 @@ form .button { padding: 9px 22px; }
     }
 }
 
-
+/* Disable hover only on the About page skill cards */
+.about-grid + .block .info-grid section:hover {
+    transform: none;
+    border-color: #393251;
+}
